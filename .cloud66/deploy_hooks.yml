@@ -3,7 +3,6 @@ probe: &probe
   target: rails
   sudo: true
   execute: true
-  destination: /tmp/probe.sh
 
 probe_run_as: &probe_run_as
   <<: *probe
